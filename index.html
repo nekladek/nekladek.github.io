@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Dark · 3‑Page</title>
+  <style>
+    /* ---------- reset & base ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0d10;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #e8edf2;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+      padding: 0 1rem;
+    }
+
+    /* ---------- main container ---------- */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ---------- nav ---------- */
+    nav {
+      background: #1a1e24;
+      padding: 0.75rem 1rem;
+      border-radius: 0 0 1.2rem 1.2rem;
+      margin: 1rem 0 2rem 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+      border: 1px solid #2c323a;
+      border-top: none;
+    }
+
+    .nav-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem 0.8rem;
+    }
+
+    .nav-inner a {
+      color: #c9d2dd;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1.1rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 40px;
+      transition: background 0.15s, color 0.15s, transform 0.1s;
+      background: transparent;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+
+    .nav-inner a:hover {
+      background: #2d3540;
+      color: #ffffff;
+    }
+
+    .nav-inner a:active {
+      transform: scale(0.96);
+    }
+
+    /* active page indicator */
+    .nav-inner a.active {
+      background: #2f3a47;
+      color: #ffffff;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+      font-weight: 600;
+    }
+
+    /* ---------- pages (content) ---------- */
+    .page {
+      display: none;
+      flex-direction: column;
+      gap: 1.8rem;
+      animation: fadeIn 0.2s ease;
+      background: #13181e;
+      padding: 2rem 1.8rem;
+      border-radius: 2rem;
+      border: 1px solid #2a313b;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+      margin-bottom: 2rem;
+      flex: 1;
+    }
+
+    .page.active-page {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0.3; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: #f0f4fa;
+      border-left: 6px solid #6c8cff;
+      padding-left: 1rem;
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: #d3dce8;
+      margin-top: 0.2rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #bcc7d4;
+      max-width: 70ch;
+    }
+
+    .placeholder-card {
+      background: #1e262f;
+      border-radius: 1.6rem;
+      padding: 1.8rem 2rem;
+      border: 1px solid #2f3844;
+      box-shadow: inset 0 2px 3px rgba(0,0,0,0.4);
+      margin: 0.5rem 0;
+    }
+
+    .placeholder-card strong {
+      color: #b0cbff;
+      font-weight: 600;
+    }
+
+    .badge {
+      background: #29323e;
+      color: #b6c8e0;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      display: inline-block;
+      border: 1px solid #3d4857;
+    }
+
+    /* footer (optional) */
+    .footer-note {
+      text-align: center;
+      color: #5f6b7a;
+      font-size: 0.9rem;
+      padding: 1.2rem 0 1.8rem 0;
+      border-top: 1px solid #222b33;
+      margin-top: 0.5rem;
+    }
+
+    /* ---------- mobile tweaks ---------- */
+    @media (max-width: 520px) {
+      body { padding: 0 0.5rem; }
+
+      .nav-inner {
+        gap: 0.3rem 0.3rem;
+        justify-content: center;
+      }
+
+      .nav-inner a {
+        font-size: 0.95rem;
+        padding: 0.4rem 0.7rem;
+        white-space: nowrap;
+        flex: 0 1 auto;
+      }
+
+      .page {
+        padding: 1.5rem 1rem;
+        border-radius: 1.5rem;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+        padding-left: 0.75rem;
+      }
+
+      h2 {
+        font-size: 1.3rem;
+      }
+
+      .placeholder-card {
+        padding: 1.2rem 1rem;
+      }
+    }
+
+    /* extra small screens */
+    @media (max-width: 380px) {
+      .nav-inner a {
+        font-size: 0.85rem;
+        padding: 0.3rem 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-inner" id="navbar">
+      <a href="#" data-page="page1" class="active">🏠 Home</a>
+      <a href="#" data-page="page2">📄 Page Two</a>
+      <a href="#" data-page="page3">📄 Page Three</a>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE 1 (landing) ========== -->
+  <div id="page1" class="page active-page">
+    <h1>↯ dark · landing</h1>
+    <p>Welcome to the main page. This is a static dark‑theme website with three pages and a responsive navbar.</p>
+    <div class="placeholder-card">
+      <span class="badge">✦ placeholder</span>
+      <p style="margin-top: 0.75rem;"><strong>Landing content</strong> — you can replace this with your own hero, cards, or any layout. The navbar stays on top and adapts to mobile.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.5rem;">
+      <div style="background: #1f2935; border-radius: 1.2rem; padding: 1rem 1.5rem; border: 1px solid #2d3845;">
+        <span style="font-size: 1.8rem;">⚡</span>
+        <p style="margin: 0.2rem 0 0 0; font-weight: 400;">Fast & static</p>
+      </div>
+      <div style="background: #1f2935; border-radius: 1.2rem; padding: 1rem 1.5rem; border: 1px solid #2d3845;">
+        <span style="font-size: 1.8rem;">🌙</span>
+        <p style="margin: 0.2rem 0 0 0; font-weight: 400;">Dark UI</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE 2 (placeholder) ========== -->
+  <div id="page2" class="page">
+    <h1>📄 Page two</h1>
+    <p>This is the second placeholder page. All pages share the same dark style and the navbar always stays accessible.</p>
+    <div class="placeholder-card">
+      <span class="badge">⏳ placeholder</span>
+      <p style="margin-top: 0.75rem;"><strong>Page 2 content</strong> — you can add images, text, lists or anything. The layout is fully responsive.</p>
+    </div>
+    <div style="background: #1e2732; border-radius: 1.2rem; padding: 1rem 1.5rem; border-left: 4px solid #6c8cff;">
+      <p style="margin: 0; font-style: italic; color: #cbd6e5;">“Lorem ipsum dolor sit amet, consectetur adipiscing elit.”</p>
+    </div>
+  </div>
+
+  <!-- ========== PAGE 3 (placeholder) ========== -->
+  <div id="page3" class="page">
+    <h1>📄 Page three</h1>
+    <p>Third placeholder page. Navigation links never break or wrap awkwardly on mobile.</p>
+    <div class="placeholder-card">
+      <span class="badge">🧩 placeholder</span>
+      <p style="margin-top: 0.75rem;"><strong>Page 3</strong> — this is a static example. You can expand with your own sections, grids, or call‑to‑action blocks.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px,1fr)); gap: 0.8rem; margin-top: 0.5rem;">
+      <div style="background: #1d2631; border-radius: 1rem; padding: 0.8rem; text-align: center; border: 1px solid #2f3a47;">🔹 item</div>
+      <div style="background: #1d2631; border-radius: 1rem; padding: 0.8rem; text-align: center; border: 1px solid #2f3a47;">🔹 item</div>
+      <div style="background: #1d2631; border-radius: 1rem; padding: 0.8rem; text-align: center; border: 1px solid #2f3a47;">🔹 item</div>
+    </div>
+  </div>
+
+  <!-- footer (optional) -->
+  <div class="footer-note">
+    <span>⚡ dark 3‑page · navbar always visible</span>
+  </div>
+</div>
+
+<!-- ========== SIMPLE ROUTER (no external deps) ========== -->
+<script>
+  (function() {
+    const navLinks = document.querySelectorAll('#navbar a');
+    const pages = {
+      page1: document.getElementById('page1'),
+      page2: document.getElementById('page2'),
+      page3: document.getElementById('page3')
+    };
+
+    // helper: switch page
+    function showPage(pageId) {
+      // hide all pages
+      Object.values(pages).forEach(p => p.classList.remove('active-page'));
+      // show target
+      if (pages[pageId]) pages[pageId].classList.add('active-page');
+
+      // update nav active class
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.dataset.page === pageId) {
+          link.classList.add('active');
+        }
+      });
+    }
+
+    // click handler
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const pageId = this.dataset.page;
+        if (pageId && pages[pageId]) {
+          showPage(pageId);
+          // optional: update URL hash (but we keep it clean)
+          // history.pushState(null, '', '#' + pageId);
+        }
+      });
+    });
+
+    // (optional) hash-based routing: if someone lands on #page2 etc.
+    function handleHash() {
+      const hash = window.location.hash.replace('#', '');
+      if (hash && pages[hash]) {
+        showPage(hash);
+      } else {
+        // default: show page1 if no hash or invalid
+        showPage('page1');
+      }
+    }
+
+    window.addEventListener('hashchange', handleHash);
+    // initial load: check hash, otherwise show page1
+    if (!window.location.hash || !pages[window.location.hash.replace('#', '')]) {
+      // ensure page1 is active (if no valid hash)
+      showPage('page1');
+    } else {
+      handleHash();
+    }
+
+    // extra: if user clicks on link with hash, we handle it via click anyway
+    // but we also want to sync if the hash changes manually
+    // also ensure that initial active state matches hash.
+  })();
+</script>
+
+</body>
+</html>
