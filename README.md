@@ -1,2 +1,3 @@
-# nekladek.github.io
-Repo for nekladek site.
+# Repo for nekladek site
+
+Static wiki-like website for Nekladek.
