@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-  <title>Dark · 3‑Page</title>
+  <title>Nekladek region</title>
   <style>
     /* ---------- reset & base ---------- */
     * {
@@ -129,29 +129,62 @@
       max-width: 70ch;
     }
 
-    .placeholder-card {
+	ul {
+      color: #bcc7d4;
+      max-width: 70ch;
+	}
+
+	a {
+	  color: #c8ff00;
+	}
+
+	a:hover {
+	  color: #88aa44;
+	  text-decoration: none;
+	}
+
+    .main-card {
       background: #1e262f;
       border-radius: 1.6rem;
-      padding: 1.8rem 2rem;
+      padding: 1rem 1rem;
       border: 1px solid #2f3844;
       box-shadow: inset 0 2px 3px rgba(0,0,0,0.4);
       margin: 0.5rem 0;
     }
 
-    .placeholder-card strong {
+    .main-card li {
+      margin-left: 2rem;
+    }
+
+    .main-card strong {
       color: #b0cbff;
       font-weight: 600;
     }
 
     .badge {
       background: #29323e;
-      color: #b6c8e0;
+      color: #b6f8a0;
       padding: 0.3rem 1rem;
+	  margin-bottom: 0.5rem;
       border-radius: 30px;
       font-size: 0.85rem;
       display: inline-block;
       border: 1px solid #3d4857;
     }
+
+	.item-card-container {
+	  display: flex;
+	  flex-wrap: wrap;
+	  gap: 1rem;
+	  margin-top: 0.5rem;
+	}
+
+	.item-card {
+	  background: #1f2935;
+	  border-radius: 1.2rem;
+	  padding: 1rem 1.5rem;
+	  border: 1px solid #2d3845;
+	}
 
     /* footer (optional) */
     .footer-note {
@@ -193,7 +226,7 @@
         font-size: 1.3rem;
       }
 
-      .placeholder-card {
+      .main-card {
         padding: 1.2rem 1rem;
       }
     }
@@ -219,31 +252,67 @@
     </div>
   </nav>
 
+
   <!-- ========== PAGE 1 (landing) ========== -->
   <div id="page1" class="page active-page">
-    <h1>↯ dark · landing</h1>
-    <p>Welcome to the main page. This is a static dark‑theme website with three pages and a responsive navbar.</p>
-    <div class="placeholder-card">
-      <span class="badge">✦ placeholder</span>
-      <p style="margin-top: 0.75rem;"><strong>Landing content</strong> — you can replace this with your own hero, cards, or any layout. The navbar stays on top and adapts to mobile.</p>
+    <h1>Nekladek region</h1>
+    <p>Welcome to the official main page of Nekladek region. The mod can be downloaded here: <a target="_blank" rel="noopener noreferrer" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2717253067">https://steamcommunity.com/sharedfiles/filedetails/?id=2717253067</a></p>
+	<img width="512" height="512" src="https://images.steamusercontent.com/ugc/4046630721117262/DC4CF9BD170BB9B0375BE419925FC211ED432C9B/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false">
+	<p>Take a look at what the map has to offer:</p>
+
+    <div class="main-card">
+	  <span class="badge">Multiple regions/countries</span>
+	  <p>The map consists of 3 neighbouring countries:</p>
+	  <br>
+	  <ul>
+	    <li>Central european-like state (using latin letters)</li>
+	    <li>Eastern european-like state (using the cyrillic alphabet)</li>
+	    <li>Middle east-like dry country (using arabic script)</li>
+	  </ul>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.5rem;">
-      <div style="background: #1f2935; border-radius: 1.2rem; padding: 1rem 1.5rem; border: 1px solid #2d3845;">
-        <span style="font-size: 1.8rem;">⚡</span>
-        <p style="margin: 0.2rem 0 0 0; font-weight: 400;">Fast & static</p>
+
+    <div class="main-card">
+      <span class="badge">PvP focused</span>
+      <p>The loot economy and the middle area on the map were created with PvP/player interaction in mind. Despite this, there's still non-PvP activities you can do (like hunting for supply drops on a boat, the usual NBC 'quest', etc.)</p>
+    </div>
+
+    <div class="main-card">
+	  <span class="badge">Tweaks and QoL improvements</span>
+	  <p>Lots of small changes including reduced item weights, inventory slot tweaks and healing items restoring MINIMAL health.</p>
+    </div>
+
+
+    <div class="item-card-container">
+
+      <div class="item-card">
+        <p>💼 New items</p>
+        <p>Better endgame armor and helmet</p>
       </div>
-      <div style="background: #1f2935; border-radius: 1.2rem; padding: 1rem 1.5rem; border: 1px solid #2d3845;">
-        <span style="font-size: 1.8rem;">🌙</span>
-        <p style="margin: 0.2rem 0 0 0; font-weight: 400;">Dark UI</p>
+
+      <div class="item-card">
+        <p>⚡ Shock</p>
+        <p>Tweaked shock system</p>
       </div>
+
+      <div class="item-card">
+        <p>🩸 Cheytac</p>
+        <p>Fan favorite endgame weapon</p>
+      </div>
+
+      <div class="item-card">
+        <p>🎒 Backpack slot</p>
+        <p>Many items go into chemlight and tool slot</p>
+      </div>
+
     </div>
   </div>
+
 
   <!-- ========== PAGE 2 (placeholder) ========== -->
   <div id="page2" class="page">
     <h1>📄 Page two</h1>
     <p>This is the second placeholder page. All pages share the same dark style and the navbar always stays accessible.</p>
-    <div class="placeholder-card">
+    <div class="main-card">
       <span class="badge">⏳ placeholder</span>
       <p style="margin-top: 0.75rem;"><strong>Page 2 content</strong> — you can add images, text, lists or anything. The layout is fully responsive.</p>
     </div>
@@ -252,11 +321,12 @@
     </div>
   </div>
 
+
   <!-- ========== PAGE 3 (placeholder) ========== -->
   <div id="page3" class="page">
     <h1>📄 Page three</h1>
     <p>Third placeholder page. Navigation links never break or wrap awkwardly on mobile.</p>
-    <div class="placeholder-card">
+    <div class="main-card">
       <span class="badge">🧩 placeholder</span>
       <p style="margin-top: 0.75rem;"><strong>Page 3</strong> — this is a static example. You can expand with your own sections, grids, or call‑to‑action blocks.</p>
     </div>
