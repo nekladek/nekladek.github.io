@@ -151,6 +151,8 @@
 	}
 
     .main-card {
+	  font-family: "Motiva Sans", Twemoji, "Noto Sans", Helvetica, sans-serif;
+	  font-weight: bold;
       background: #1e262f;
       border-radius: 1.6rem;
       padding: 1rem 1rem;
@@ -169,12 +171,13 @@
     }
 
     .badge {
+	  font-weight: normal;
       background: #29323e;
       color: #b6f8a0;
       padding: 0.3rem 1rem;
 	  margin-bottom: 0.5rem;
       border-radius: 30px;
-      font-size: 0.85rem;
+      font-size: 1rem;
       display: inline-block;
       border: 1px solid #3d4857;
     }
@@ -187,6 +190,8 @@
 	}
 
 	.item-card {
+	  font-family: "Motiva Sans", Twemoji, "Noto Sans", Helvetica, sans-serif;
+	  font-weight: bold;
 	  background: #1f2935;
 	  border-radius: 1.2rem;
 	  padding: 1rem 1.5rem;
@@ -254,8 +259,8 @@
   <nav>
     <div class="nav-inner" id="navbar">
       <a href="#" data-page="page1" class="active">🏠 Home</a>
-      <a href="#" data-page="page2">📄 Page Two</a>
-      <a href="#" data-page="page3">📄 Page Three</a>
+      <a href="#" data-page="page2">📄 Tweaks</a>
+      <a href="#" data-page="page3">📄 Gallery</a>
     </div>
   </nav>
 
@@ -292,6 +297,12 @@
     <div class="item-card-container">
 
       <div class="item-card">
+        <p>M4 Nightstalker</p>
+        <p>Skin based on WarZ fn scar nightstalker</p>
+		<img width="256" src="/assets/img/ASR_Fn_scar_NightCamo.webp">
+      </div>
+
+      <div class="item-card">
         <p>💼 New items</p>
         <p>Better endgame armor and helmet</p>
       </div>
@@ -317,15 +328,50 @@
 
   <!-- ========== PAGE 2 (placeholder) ========== -->
   <div id="page2" class="page">
-    <h1>📄 Page two</h1>
-    <p>This is the second placeholder page. All pages share the same dark style and the navbar always stays accessible.</p>
+    <h1>📄 Tweaks</h1>
+    <p>This page has a list of all the tweaks that come with the mod by default.</p>
+
     <div class="main-card">
-      <span class="badge">⏳ placeholder</span>
-      <p style="margin-top: 0.75rem;"><strong>Page 2 content</strong> — you can add images, text, lists or anything. The layout is fully responsive.</p>
+      <span class="badge">⏳ Random tweaks</span>
+	  
+	  <ul>
+	    <li>Morphine heals 5 HP over 1 minute.</li>
+	    <li>
+		  M4A1 Nightstalker.
+		  <div style="background: #1e2732; border-radius: 1.2rem; padding: 1rem 1.5rem; border-left: 4px solid #6c8cff;">
+		    <img width="256" src="/assets/img/m4a1 ns.webp">
+			<br>
+            <p style="margin: 0; font-style: italic; color: #cbd6e5;">Based on the FN Scar Nightstalker from WarZ</p>
+			<img width="256" src="/assets/img/ASR_Fn_scar_NightCamo.webp">
+          </div>
+		</li>
+	    <li>Reworked shock multipliers, peopke don't go uncon from 1 bullet.</li>
+	  </ul>
     </div>
-    <div style="background: #1e2732; border-radius: 1.2rem; padding: 1rem 1.5rem; border-left: 4px solid #6c8cff;">
-      <p style="margin: 0; font-style: italic; color: #cbd6e5;">“Lorem ipsum dolor sit amet, consectetur adipiscing elit.”</p>
+
+    <div class="main-card">
+      <span class="badge">⏳ Item tweaks</span>
+	  
+	  <ul>
+	    <li>Item weight</li>
+	    <li>Item durability</li>
+	    <li>Item slots</li>
+	    <li>Item insulation</li>
+	  </ul>
     </div>
+
+    <div class="main-card">
+      <span class="badge">⏳ VSS tweak</span>
+	  
+	  <ul>
+	    <li>Slightly changed look</li>
+	    <li>Damage 75 -> 95</li>
+	    <li>Different ammo (SPP) so ppl can tell something is changed</li>
+	    <li>Harder to find</li>
+	    <li>Lot harder to find 30 rnd mag</li>
+	  </ul>
+    </div>
+
   </div>
 
 
